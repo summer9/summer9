@@ -1,7 +1,7 @@
 ## Hi there, I'm Phuong Le 👋
 I’m a curious learner with an interest in data. 
 
-I am currently studying BA in Computer Applications at HAMK University of Applied Sciences in Finland
+I graduated BBA Computer Applications at HAMK University of Applied Sciences in Finland
 
 ## My projects:
 [Data_Job_Posting_USE SQL](https://github.com/summer9/SQL_PROJECT_DATA_JOB_POSTING/blob/main/README.md)
